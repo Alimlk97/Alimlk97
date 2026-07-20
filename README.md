@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Ali
 
-<!--
-**Alimlk97/Alimlk97** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A student of Geomatics Engineering with a particular interest in satellite geodesy, positioning and navigation.
 
-Here are some ideas to get you started:
+My work focuses on the mathematical and computational aspects of positioning and navigation, with an emphasis on estimation methods and algorithm development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research Interests
+
+- Positioning and Navigation
+- Global Navigation Satellite Systems (GNSS)
+- Smartphone GNSS measurements
+- Inertial Navigation Systems (INS)
+- Multi-sensor Fusion
+- Estimation Theory
+
+## Topics I've Studied and Implemented:
+
+### Global Navigation Satellite Systems (GNSS)
+
+- Standard Point Positioning (SPP)
+- Differential GPS (DGPS)
+- Precise Point Positioning (PPP)
+- Real-Time Kinematic (RTK)
+- GNSS observation modeling
+- Float ambiguity estimation
+- Coordinate systems, reference frames, and time systems
+- Atmospheric modeling for GNSS
+- GNSS systematic error modeling
+
+### Estimation & Adjustment
+
+- Weighted Least Squares (WLS)
+- Extended Kalman Filters (EKF)
+- Least-squares adjustment
+- Regularization and numerical stabilization
+- Basic Least-Squares Variance Component Estimation (LS-VCE)
+
+### Geomatics & Navigation
+
+- Inertial Measurement Units (IMUs)
+- Basic satellite altimetry (measurement processing and crossover adjustment)
+- Basic ROS
+
+### Machine Learning
+
+- Neural networks implemented from scratch
+- Regression and classification models
+
+Always learning, one algorithm at a time...
