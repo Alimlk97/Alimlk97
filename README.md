@@ -3,19 +3,6 @@
 A student of Geomatics Engineering with a particular interest in satellite geodesy, positioning and navigation.
 
 My work focuses on the mathematical and computational aspects of positioning and navigation, with an emphasis on estimation methods and algorithm development.
-
-# current work
-## GNSSpyToolbox: 
-a python package for GNSS measurement processing
-- positioning modes: spp, ppp, dgnss, rtk
-- constellations: GPS, GLONASS, Galileo, BeiDou
-- ambiguity solution: float, lambda and mlambda will be implemented in future updates
-- sensor fusion: GNSS only, imu fusion will be implemented in future updates
-  
-## Neural Networks:
-some generic neural network processing codes
-- MLP: a regression code structure with outputs and trained results using trigonometric activation functions
-- classification and more templates will be added in the future
  
 # Research Interests
 
